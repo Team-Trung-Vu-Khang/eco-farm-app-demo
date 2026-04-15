@@ -37,12 +37,12 @@ export default defineConfig({
     },
     dedupe: ["react", "react-dom", "wouter"],
   },
-  base: "/farm-demo",
+  base: "/farm",
   // build: { target: "esnext" },
   server: {
-    port: 3004,
+    port: 3001,
   },
   preview: {
-    port: 3004,
+    port: 3001,
   },
 });

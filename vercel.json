@@ -1,3 +1,20 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/farm/assets/:path*",
+      "destination": "/assets/:path*"
+    },
+    {
+      "source": "/farm/vite.svg",
+      "destination": "/vite.svg"
+    },
+    {
+      "source": "/farm",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/farm/:path*",
+      "destination": "/index.html"
+    }
+  ]
 }
