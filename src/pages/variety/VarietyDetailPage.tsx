@@ -1,7 +1,4 @@
-import {
-  AdminLayout,
-  Button,
-} from "@Team-Trung-Vu-Khang/eco-shared-ui";
+import { AdminLayout, Button } from "@Team-Trung-Vu-Khang/eco-shared-ui";
 import { Sprout } from "lucide-react";
 import { Link, useParams } from "wouter";
 import { VarietyDetailContent } from "./components/VarietyDetailContent";
@@ -50,7 +47,9 @@ export default function VarietyDetailPage({
     );
   }
 
-  const content = <VarietyDetailContent variety={variety} isStandalone={isStandalone} />;
+  const content = (
+    <VarietyDetailContent variety={variety} isStandalone={isStandalone} />
+  );
 
   return isStandalone ? (
     <AdminLayout

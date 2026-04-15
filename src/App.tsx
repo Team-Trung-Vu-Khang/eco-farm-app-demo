@@ -1,4 +1,4 @@
-import { Route, Switch } from "wouter";
+import { Route, Switch, Router as WouterRouter } from "wouter";
 import Dashboard from "./pages/dashboard/Dashboard";
 import TerrainPage from "./pages/terrain/TerrainPage";
 
@@ -304,7 +304,11 @@ function Router() {
       <Route path="/docs/:id" component={DocsDetailPage} />
       <Route path="/variety" component={VarietyPage} />
       <Route path="/variety/create" component={CreateVarietyPage} />
-      <Route path="/variety/:id" component={VarietyDetailPage} />
+      <Route
+        path="/variety/:id"
+        //@ts-expect-error
+        component={VarietyDetailPage}
+      />
       <Route path="/variety/:id/edit" component={VarietyEditPage} />
       <Route path="/seed" component={SeedPage} />
       <Route path="/seed/create" component={CreateSeedPage} />
@@ -373,10 +377,12 @@ function Router() {
 
 function App() {
   return (
-    <TooltipProvider>
-      <Toaster />
-      <Router />
-    </TooltipProvider>
+    <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+      <TooltipProvider>
+        <Toaster />
+        <Router />
+      </TooltipProvider>
+    </WouterRouter>
   );
 }
 
