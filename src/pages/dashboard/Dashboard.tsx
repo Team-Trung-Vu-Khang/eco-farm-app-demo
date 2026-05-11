@@ -1,7 +1,4 @@
-import {
-  AdminLayout,
-  AdminTestSidebar,
-} from "@Team-Trung-Vu-Khang/eco-shared-ui";
+import { AdminTestLayout } from "@Team-Trung-Vu-Khang/eco-shared-ui";
 import { OverviewStats } from "./components/OverviewStats";
 import { YieldChart } from "./components/YieldChart";
 import { CropAreaChart } from "./components/CropAreaChart";
@@ -11,7 +8,7 @@ import { DashboardAlerts } from "./components/DashboardAlerts";
 
 export default function Dashboard() {
   return (
-    <AdminTestSidebar
+    <AdminTestLayout
       title="Dashboard"
       description="Tổng quan hệ thống quản lý nông trại"
     >
@@ -30,6 +27,6 @@ export default function Dashboard() {
 
         <DashboardAlerts />
       </div>
-    </AdminTestSidebar>
+    </AdminTestLayout>
   );
 }
